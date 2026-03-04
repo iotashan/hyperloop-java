@@ -42,7 +42,7 @@
     "hyperloop-common": "appcelerator/hyperloop-common",
     "node-appc": "~0.1.30",
     "async": "~0.2.9",
-    "underscore": "1.5.2",
+    "underscore": "1.13.8",
     "lodash": "2.4.1",
     "wrench": "1.5.4",
     "semver": "2.2.1",
